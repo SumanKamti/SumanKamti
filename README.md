@@ -1,11 +1,89 @@
-# 💫 About Me:
-🔭 Working on backend & AI projects  <br>🌱 Learning backend development & APIs  <br>👯 Open to collaboration on open-source projects  <br>💬 Ask me about Git, GitHub, and backend basics  <br>⚡ I like building things from scratch 🚀
+# Suman Kamti
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
+### AI & Machine Learning Engineering Student
 
+I build applications that combine machine learning, backend
+development and practical problem-solving.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SumanKamti&theme=dark&no-frame=true&no-bg=true&margin-w=4)
+My interests include artificial intelligence, computer vision,
+natural language processing and intelligent automation.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Studying Artificial Intelligence & Machine Learning at CHARUSAT
+- Building AI-powered applications and backend systems
+- Exploring scalable APIs and machine learning deployment
+- Open to internships and collaborative projects
+
+---
+
+## Technical Skills
+
+**Languages**
+
+[![Skills](https://skillicons.dev/icons?i=python,js,html,css&theme=dark)](https://skillicons.dev)
+
+**Frameworks & Libraries**
+
+[![Skills](https://skillicons.dev/icons?i=flask,tensorflow,sklearn&theme=dark)](https://skillicons.dev)
+
+**Databases & Tools**
+
+[![Skills](https://skillicons.dev/icons?i=postgres,git,github,docker,vscode&theme=dark)](https://skillicons.dev)
+
+---
+
+## Featured Projects
+
+### [SalesSense AI](https://github.com/SumanKamti/SalesSense-AI)
+
+AI-powered sales conversation analysis platform featuring
+speech transcription, speaker identification, sentiment
+analysis and personalized coaching insights.
+
+`Python` `Whisper` `Gemini` `PostgreSQL` `JavaScript`
+
+### [Bolkar Kaam](https://github.com/SumanKamti/Bolkar-Kaam)
+
+A multilingual voice-first business ledger that helps Indian
+shopkeepers manage transactions, credit and inventory using
+natural speech.
+
+`Python` `Voice Recognition` `Docker`
+
+### [GraphSentry](https://github.com/SumanKamti/graphsentry)
+
+A graph-based security investigation agent that analyzes
+synthetic suspicious login events and explains connected risks.
+
+`Python` `FalkorDB` `Streamlit` `Cypher`
+
+### [SnapCook AI](https://github.com/SumanKamti/ai-pantry-manager)
+
+A computer vision-powered kitchen assistant that identifies
+ingredients and recommends recipes based on available inventory.
+
+`Python` `TensorFlow` `MobileNetV2` `Flask`
+
+### [Email Spam Classifier](https://github.com/SumanKamti/spam-classifier)
+
+A machine learning web application that classifies email
+messages using natural language processing.
+
+`Python` `Scikit-learn` `NLP` `Flask`
+
+---
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Computer Vision
+- Natural Language Processing
+- Backend Engineering
+- AI Agents & Automation
+
+---
+
+## Connect With Me
+
+[LinkedIn](YOUR_LINKEDIN_URL) ·
+[LeetCode](YOUR_LEETCODE_URL) ·
+[Email](mailto:YOUR_EMAIL)
