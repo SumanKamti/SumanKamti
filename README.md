@@ -33,7 +33,7 @@ natural language processing and intelligent automation.
 
 ## Featured Projects
 
-### [SalesSense AI](https://github.com/SumanKamti/SalesSense-AI)
+### [SalesSense AI](https://github.com/SumanKamti/sales-sense-ai)
 
 AI-powered sales conversation analysis platform featuring
 speech transcription, speaker identification, sentiment
@@ -41,7 +41,7 @@ analysis and personalized coaching insights.
 
 `Python` `Whisper` `Gemini` `PostgreSQL` `JavaScript`
 
-### [Bolkar Kaam](https://github.com/SumanKamti/Bolkar-Kaam)
+### [Bolkar Kaam](https://github.com/SumanKamti/bolkar-kaam)
 
 A multilingual voice-first business ledger that helps Indian
 shopkeepers manage transactions, credit and inventory using
@@ -56,14 +56,14 @@ synthetic suspicious login events and explains connected risks.
 
 `Python` `FalkorDB` `Streamlit` `Cypher`
 
-### [SnapCook AI](https://github.com/SumanKamti/ai-pantry-manager)
+### [SnapCook AI](https://github.com/SumanKamti/snapcook-ai)
 
 A computer vision-powered kitchen assistant that identifies
 ingredients and recommends recipes based on available inventory.
 
 `Python` `TensorFlow` `MobileNetV2` `Flask`
 
-### [Email Spam Classifier](https://github.com/SumanKamti/spam-classifier)
+### [Email Spam Classifier](https://github.com/SumanKamti/email-spam-classifier)
 
 A machine learning web application that classifies email
 messages using natural language processing.
